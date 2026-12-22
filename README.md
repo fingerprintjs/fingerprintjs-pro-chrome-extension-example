@@ -15,6 +15,13 @@
   <a href="https://discord.gg/39EpE2neBg"><img src="https://img.shields.io/discord/852099967190433792?style=for-the-badge&label=Discord&logo=Discord&logoColor=white" alt="Discord server"></a>
 </p>
 
+> [!CAUTION]
+> **This repository is deprecated and no longer maintained.**
+>
+> Fingerprint no longer maintains a Chrome extension example or official Chrome extension integration. This repository is archived for historical reference only, will not receive further updates (including API v4 support or security patches), and should not be used in production.
+>
+> For supported client-side integrations, see the [Fingerprint documentation](https://docs.fingerprint.com/docs/frontend-libraries).
+
 # Fingerprint Pro Chrome Extension Example
 
 Fingerprint is a device intelligence platform offering 99.5% accurate visitor identification.
